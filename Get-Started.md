@@ -5,11 +5,11 @@ Make sure that the assemblies of the toolbox are unblocked. This will give a lot
 ![Unblock Assemblies](https://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/UnblockAssemblies.png)
 
 Extract the zip on your pc.
-![extract package](ttps://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/extract%20package.png)
+![extract package](https://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/extract%20package.png)
 
 Choose a directory to extract.
-![extract package](ttps://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/choose%20extract%20location.png)
+![extract package](https://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/choose%20extract%20location.png)
 
 You can now start the XRM Toolbox.
-![extract package](ttps://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/Start%20toolbox.png)
+![extract package](https://raw.githubusercontent.com/stevendewaele/MarketingListManager/master/wiki%20toolbox/GetStarted/Start%20toolbox.png)
 
