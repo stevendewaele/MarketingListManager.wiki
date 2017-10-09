@@ -1,1 +1,1 @@
-Welcome to the Ultimate Marketing List Manager dor Dynamics 365!
+Welcome to the Ultimate Marketing List Manager for Dynamics 365!
